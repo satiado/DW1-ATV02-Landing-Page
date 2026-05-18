@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-width=1.0">
+    <title>Bella Pizza</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <header class="header bg-danger">
+        <h1 class="logo">Bella Pizza</h1>
+        <nav class="nav-menu">
+            <a href="#cardapio">Cardápio</a>
+            <a href="#sobre">Sobre</a>
+            <a href="#contato">Contato</a>
+        </nav>
+    </header>
+
+    <section id="hero" class="hero-section">
+        <div class="container mt-4">
+            <div class="alert alert-warning text-center fw-bold shadow-sm" role="alert">
+                🔥 Promoção Especial: Frete Grátis nas pizzas tamanho Família!
+            </div>
+        </div>
+        
+        <div class="hero-content">
+            <h2>A verdadeira pizza italiana na sua casa</h2>
+            <p>Massa artesanal, ingredientes frescos e assada em forno a lenha.</p>
+            
+            <div class="btn-container">
+                <button class="btn btn-danger btn-lg shadow">Compre agora</button>
+                <span class="badge-oferta">Oferta!</span>
+            </div>
+        </div>
+    </section>
+
+    <section id="cardapio" class="cardapio-section">
+        <h2 class="section-title">Nosso Cardápio</h2>
+        <div class="cardapio-container">
+            <div class="pizza-card">
+                <h3>Portuguesa</h3>
+                <p>Molho de tomate, queijo muçarela, presunto, ovos cozidos, cebola e azeitonas.</p>
+            </div>
+            <div class="pizza-card">
+                <h3>Pepperoni</h3>
+                <p>Mussarela derretida coberta com fatias generosas de pepperoni.</p>
+            </div>
+            
+            <div class="pizza-card">
+                <h3>Frango com Catupiry</h3>
+                <p>Queijo muçarela, frango desfiado temperado, o clássico requeijão cremoso Catupiry e orégano.</p>
+            </div>
+            <div class="pizza-card">
+                <h3>Hot dog</h3>
+                <p>Salsicha, muçarela, purê de batata, catupiry, ervilha, batata palha, ketchup e maionese.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="sobre" class="sobre-section">
+        <div class="sobre-img">
+            <img src="https://images.unsplash.com/photo-1584782930699-383ed067a486?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" alt="Forno de pizza e preparo">
+        </div>
+        <div class="sobre-texto">
+            <h2>Sobre a Bella Pizza</h2>
+            <p>Fundada em 1990, a Bella Pizza traz a tradição e o sabor inconfundível das pizzarias clássicas da Itália. Nossa paixão é criar momentos felizes em volta da mesa com ingredientes selecionados e muito amor em cada fatia.</p>
+        </div>
+    </section>
+
+    <section id="contato" class="contato-section ">
+        <h2 class="section-title">Fale Conosco</h2>
+        
+        <div class="contato-info">
+            <div class="info-block">
+                <h4>Endereço</h4>
+                <p>Rua das Massas, 123 - Centro</p>
+            </div>
+            <div class="info-block">
+                <h4>Telefone</h4>
+                <p>(11) 98765-4321</p>
+            </div>
+            <div class="info-block">
+                <h4>Funcionamento</h4>
+                <p>Terça a Domingo<br>18h às 23h30</p>
+            </div>
+        </div>
+
+        <div class="container mt-5" style="max-width: 600px;">
+            <form onsubmit="event.preventDefault(); new bootstrap.Modal(document.getElementById('modalSucesso')).show();">
+                <div class="mb-3">
+                    <label for="nome" class="form-label">Nome Completo</label>
+                    <input type="text" class="form-control" id="nome" required>
+                </div>
+                <div class="mb-3">
+                    <label for="mensagem" class="form-label">Mensagem</label>
+                    <textarea class="form-control" id="mensagem" rows="3" required></textarea>
+                </div>
+                <button type="submit" class="btn btn-primary w-100">Enviar Mensagem</button>
+            </form>
+        </div>
+    </section>
+
+    <div class="modal fade" id="modalSucesso" tabindex="-1" aria-labelledby="modalSucessoLabel" aria-hidden="true">
+        <div class="modal-dialog">
+            <div class="modal-content">
+                <div class="modal-header bg-success text-white">
+                    <h5 class="modal-title" id="modalSucessoLabel">Sucesso!</h5>
+                    <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body">
+                    Sua mensagem foi enviada com sucesso. Nossa equipe retornará o contato em breve!
+                </div>
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Fechar</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <footer class="footer">
+        <p>&copy; 2026 Bella Pizza. Todos os direitos reservados.</p>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

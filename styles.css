@@ -1,0 +1,205 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    color: #222222;
+    padding-top: 80px; 
+}
+
+.header {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    background-color: #f8f9fa;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    padding: 20px 40px;
+    z-index: 1000;
+    
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    color: #222;
+    font-size: 24px;
+}
+
+.nav-menu a {
+    text-decoration: none;
+    color: #222;
+    margin-left: 20px;
+    font-weight: bold;
+    transition: color 0.3s;
+}
+
+.nav-menu a:hover {
+    color: #dc3545;
+}
+
+.hero-section {
+    background-color: #fffaf0;
+    padding: 40px 20px 80px;
+    text-align: center;
+}
+
+.hero-content h2 {
+    font-size: 2.5rem;
+    margin-bottom: 15px;
+    color: #212529;
+}
+
+.hero-content p {
+    font-size: 1.2rem;
+    margin-bottom: 30px;
+}
+
+.btn-container {
+    position: relative; 
+    display: inline-block;
+}
+
+.badge-oferta {
+    position: absolute; 
+    top: -15px;
+    right: -20px;
+    background-color: #ffc107;
+    color: #000000;
+    padding: 5px 10px;
+    border-radius: 20px;
+    font-size: 14px;
+    font-weight: bold;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.2);
+    transform: rotate(15deg);
+}
+
+.section-title {
+    text-align: center;
+    margin-bottom: 40px;
+    font-size: 2rem;
+    color: #dc3545;
+}
+
+.cardapio-section {
+    padding: 60px 20px;
+    background-color: #ffffff;
+}
+
+.cardapio-container {
+    display: flex;
+    flex-wrap: wrap; 
+    gap: 20px;       
+    justify-content: center;
+}
+
+.pizza-card {
+    background-color: #f8f9fa;
+    border: 1px solid #dddddd;
+    border-radius: 8px;
+    padding: 20px;
+    width: calc(25% - 20px);
+    text-align: center;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+}
+
+.pizza-card h3 {
+    margin-bottom: 15px;
+    color: #212529;
+}
+
+.sobre-section {
+    display: flex;
+    align-items: center;
+    padding: 60px 40px;
+    background-color: #fffaf0;
+    gap: 40px;
+}
+
+.sobre-img {
+    flex: 1;
+}
+
+.sobre-img img {
+    width: 100%;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+.sobre-texto {
+    flex: 1;
+}
+
+.sobre-texto h2 {
+    color: #dc3545;
+    margin-bottom: 20px;
+}
+
+.sobre-texto p {
+    line-height: 1.6;
+    font-size: 1.1rem;
+}
+
+.contato-section {
+    padding: 60px 20px;
+    background-color: #ffffff;
+}
+
+.contato-info {
+    display: flex;
+    justify-content: space-around; 
+    margin-bottom: 40px;
+    text-align: center;
+}
+
+.info-block h4 {
+    margin-bottom: 10px;
+    color: #dc3545;
+}
+
+.footer {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+    background-color: #343a40;
+    color: white;
+}
+
+@media (max-width: 768px) {
+    .header {
+        flex-direction: column;
+        padding: 15px 20px;
+    }
+
+    .nav-menu {
+        margin-top: 15px;
+    }
+
+    .nav-menu a {
+        margin: 0 10px;
+    }
+
+    body {
+        padding-top: 110px;
+    }
+
+    .pizza-card {
+        width: 100%; 
+    }
+
+    .sobre-section {
+        flex-direction: column;
+        text-align: center;
+        padding: 40px 20px;
+    }
+
+    .contato-info {
+        flex-direction: column;
+        gap: 30px;
+    }
+}
